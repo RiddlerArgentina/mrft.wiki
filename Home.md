@@ -12,8 +12,11 @@ sure to be using the latest version.
 1. Run: `java -jar mrft-VERSION.jar`
 
 ### Direct download
-Once it's stable enough I will post a direct download link here... but really
+Once it's stable enough I will post a direct download link here... but really,
 building it is easy!
 
 ## What's next?
 - [[Getting familiar with the `mrft` GUI|Tour]]
+- [[Playing with examples|Examples]]
+- [[Generating and transforming data|Data manipulation]]
+- [[Integration|Integration]]
