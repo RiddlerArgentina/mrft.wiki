@@ -52,11 +52,13 @@ This usually happens with synthetic data, since adjustment is **too perfect**
 the training and validation datasets are basically one in the same.
 
 ## Adding some noise
-Noise is a bad thing that should be removed, why do we want to add it? well the
-fact is that NN tend to work better with noisy data (not so noisy mind you).
+Noise is a bad thing that should be removed, why do we want to add it? well
+the fact is that NN tend to work better with noisy data (not so noisy mind
+you).
 
-There are several ways to add noise, but for this will use a transformation, so
-go to `Dataset -> Transform... -> Custom Function (All)`, something like this should appear:
+There are several ways to add noise, but for this we'll use a transformation,
+so go to `Dataset -> Transform... -> Custom Function (All)`, something like
+ this should appear:
 
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/custransf.png|alt=FirstPlot]]
 
@@ -77,8 +79,8 @@ As the NN trains itself the synaptic weights of the training epochs are saved
 (not all of them), so now we must decide which of all the weights to use,
 click on the error table (`Error Plots` panel), and when you start selecting
 rows, you should see two things, one is that the red plot of the function plot
-changes, and the second one is that a line (or guide) appears in the error plot
-this indicates in the graph the moment of that particular weight.
+changes, and the second one is that a line (or guide) appears in the error
+plot this indicates in the graph the moment of that particular weight.
 
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/guide.png|alt=Guide]]
 
