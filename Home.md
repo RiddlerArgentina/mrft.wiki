@@ -15,6 +15,9 @@ sure to be using the latest version.
 Once it's stable enough I will post a direct download link here... but really,
 building it is easy!
 
+Well... [here](http://bit.ly/2fXbvYj) are some packaged `jars`, and here's the
+program [`mrft-1.0.jar`](http://bit.ly/2fL2wLe).
+
 ## Quick start
 Once running go to `Examples` -> Select one and press `F5` so it will start
 training.
