@@ -15,6 +15,10 @@ sure to be using the latest version.
 Once it's stable enough I will post a direct download link here... but really,
 building it is easy!
 
+## Quick start
+Once running go to `Examples` -> Select one and press `F5` so it will start
+training.
+
 ## What's next?
 - [[Getting familiar with the `mrft` GUI|Tour]]
 - [[Playing with examples|Examples]]
