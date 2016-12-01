@@ -65,3 +65,34 @@ We'll leave the `x` value as it is, but in the `fx` text field write:
 something like this:
 
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/secondplot.png|alt=SecondPlot]]
+
+Try pressing `F5` now so it re trains...
+
+Yes, I lied (not entirely) gaussian noise didn't change the validation error,
+but I'll let you figure out why on your own (one clue: `Box–Muller`, the
+rest is _simple_ math).
+
+## Selecting the right weights
+As the NN trains itself the synaptic weights of the training epochs are saved
+(not all of them), so now we must decide which of all the weights to use,
+click on the error table (`Error Plots` panel), and when you start selecting
+rows, you should see two things, one is that the red plot of the function plot
+changes, and the second one is that a line (or guide) appears in the error plot
+this indicates in the graph the moment of that particular weight.
+
+[[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/guide.png|alt=Guide]]
+
+Once you are satisfied with the results (i.e. choose the "best" weights
+<sup id="a1">[1](#f1)</sup>)
+
+## Now what?
+I don't actually have time to finish it today, but the gist is: we will use
+that synaptic weight to predict values of an unknown EKG, and estimate how
+similar is it with the training value (mse), with that, we'll choose the one
+with the lowest mse (mean square error) is the one that we'll accept as
+correct.
+@TODO complete example
+
+<b id="f1"><sup>1</sup></b> There are several criteria for choosing the "best"
+as a rule of thumb pick the closest to the left with the lowest error, or the
+point where the validation an training errors intersect. [↩](#a1)
