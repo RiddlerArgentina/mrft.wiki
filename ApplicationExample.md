@@ -63,7 +63,7 @@ so go to `Dataset -> Transform... -> Custom Function (All)`, something like
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/custransf.png|alt=FirstPlot]]
 
 We'll leave the `x` value as it is, but in the `fx` text field write:
-`fx + gaussian2(fx, 0.1)` then click on apply, your data now must look
+`gaussian2(fx, 0.1)` then click on apply, your data now must look
 something like this:
 
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/secondplot.png|alt=SecondPlot]]
@@ -72,7 +72,8 @@ Try pressing `F5` now so it re trains...
 
 Yes, I lied (not entirely) gaussian noise didn't change the validation error,
 but I'll let you figure out why on your own (one clue: `Box–Muller`, the
-rest is _simple_ math).
+rest is _simple_ math). For a bit more information about this see
+`Adding noise` in [[Data manipulation]]
 
 ## Selecting the right weights
 As the NN trains itself the synaptic weights of the training epochs are saved
