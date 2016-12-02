@@ -6,6 +6,7 @@ downloading
 file.
 Once yo save it, open `mrft` and drop it over the table where you want it, the
 effect should be something like:
+
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/drop.png|alt=Dandd]]
 
 # Adding data from a custom function
@@ -64,7 +65,7 @@ you to figure out.
 - Gaussian noise `//<- the recommended noise`
 
 Gaussian noise will basically add (or subtract) a random amount to the data
-(following the same rules described in [Random (gaussian)]).
+(following the same rules described in `Random (gaussian)`).
 
 Soooooo... let's get started, load a dataset (you should know how to do this
 by now), and go to `Dataset->Transform...->Custom Function (All)`, you'll see
