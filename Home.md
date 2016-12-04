@@ -24,6 +24,5 @@ training.
 
 ## What's next?
 - [[Getting familiar with the `mrft` GUI|Tour]]
-- [[Playing with examples|Examples]]
 - [[Generating and transforming data|Data manipulation]]
 - [[Integration|Integration]]
