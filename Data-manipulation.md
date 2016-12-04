@@ -101,3 +101,9 @@ emulate this by copying all (or some) of the data in the same table, and then
 adding the noise that we talk about in the previous section (the order is
 important, since if we copy data AFTER adding noise we are not doing nothing at
 all except making training slower and overfitting worst).
+
+# About plotting noise
+
+The ideal way of plotting noisy data is setting `Plot options->Point` instead 
+of `Path`, that way you should see a _cloud_ of points instead of a very weird
+looking line.
