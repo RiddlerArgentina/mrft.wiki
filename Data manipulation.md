@@ -91,7 +91,8 @@ number by 100).
 The name of the function is `gaussian2` (there's one called `gaussian` that
 uses a default value of 0 for the average and 1 for the variance). The final
 expression should be something like `gaussian2(fx, 0.1)` or in general
-`gaussian2(fx, max(fx))` (please note that `max(fx)` isn't really a function).
+`gaussian2(fx, 1 / (max(fx) * 100))` (please note that `max(fx)` isn't really
+a function).
 
 # Adding more noise
 

@@ -14,11 +14,11 @@ a less accurate result... _or does it?_)
 
 ## About the EKG
 EKGs or ECGs (whichever you like) is basically a set of five (three, five or
-six) different signals or derivations. Most of the bibliographic information and
-cardiological knowledge is in the time domain, and unfortunately most of the
-features usually extracted for NN training are frequency based, which brings us
-to a little problem, no cardiologist wants to apply something that he/she can't
-understand.
+six) different signals or _derivations_. Most of the bibliographic
+information and cardiological knowledge is in the time domain, and
+unfortunately most of the features usually extracted for NN training are
+frequency based, which brings us to a little problem, no cardiologist wants to
+apply something that he/she can't understand.
 
 We can of course analyze an ECG in the time domain, and with a little tinkering
 the results are actually quite encouraging.
