@@ -1,5 +1,3 @@
-# Welcome to the `mrft` wiki!
-
 ## Getting and running `mrft`
 The ideal way of getting `mrft` is to build it from source, that way you can be
 sure to be using the latest version.
