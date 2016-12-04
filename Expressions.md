@@ -38,7 +38,7 @@ numbers, the order of evaluation is as follows:
 ```
 FIRST->  * / %  - +  > >= < <=  ¬  &  |  == !=   <-LAST
          -----  ---  ---------  -  -  -  -----    
-         ^^^ The dashes indicate the ones with the same precedence
+         ^^^ The dashes indicate groups with the same precedence
 ```
 When operators have the same precedence they will be evaluated from left to
 right.
@@ -59,10 +59,6 @@ Google access to find the ones that don't actually know.
 Please note that all of the trigonometric functions work in radian:
 `sin`, `cos`, `tan`, `asin`, `acos`, `atan`, `sinh`, `cosh`, `tanh` and `sinc`.
 
-### Misc
-`abs`, `log`, `log10`, `log2`, `log1p`, `ceil`, `floor`, `sqrt`, `cbrt`, `pow`,
-`exp`, `expm1`, `signum`.
-
 ### Boolean
 - No arguments: `false`, `true`
 - One argument: `not`
@@ -71,6 +67,24 @@ Please note that all of the trigonometric functions work in radian:
 - Three arguments: `if` which is used like this
   `if(boolean_exp, val_if_true, val_if_false)` that means that
   `if(0 < 1, 5, 10) -> 5`
+
+### Misc
+`abs`, `log`, `log10`, `log2`, `log1p`, `ceil`, `floor`, `sqrt`, `cbrt`, `pow`,
+`exp`, `expm1`, `signum`.
+
+### Random (noise)
+
+There are 4 random (non deterministic functions available):
+- No arguments: 
+  - `rand`: random uniformly distributed number between `0.0` (inclusive) and `1.0` 
+    (exclusive).
+  - `gaussian`: random gaussianly distributed number with average `0.0` and 
+    variance `1.0`
+- Two arguments:
+  - `rand2(start, end)`: random uniformly distributed number between `start` 
+    (inclusive) and `end` (exclusive).
+  - `gaussian2(avg, var)`: random gaussianly distributed number with average `avg` 
+    and  variance `var`
 
 ### Constants
 There are two constants implemented as functions (for reasons I will not
