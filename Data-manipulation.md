@@ -98,4 +98,6 @@ a function).
 
 Usually in a real dataset we have several values for the same `x`, we can
 emulate this by copying all (or some) of the data in the same table, and then
-adding the noise that we talk about in the previous section.
+adding the noise that we talk about in the previous section (the order is
+important, since if we copy data AFTER adding noise we are not doing nothing at
+all except making training slower and overfitting worst).
