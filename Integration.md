@@ -40,3 +40,8 @@ create a file
 ```
 $ java -jar mrft-VERSION.jar -csv FILENAME VALUES | tee OUT.csv
 ```
+
+## GNU Octave
+The current version of `libai` supports exporting matrices as `Octave-Level-1` 
+binary matrices, but it still doesn't do that for `MLP`, so if someone actually
+want's to collaborate with some code, or wait a bit till I have some spare time.
