@@ -47,7 +47,7 @@ For this one you should actually now something about
 [Gaussian/Normal](https://en.wikipedia.org/wiki/Normal_distribution)
 distributions (yeah it's a long and uninformative article), what's important is
 to know that the random points will be centered around the value set in
-`average` (so it's a good idea for average to be inside the interval), and that
+`average` (so it's a good idea for `average` to be inside the interval), and that
 the `variance` value will tell the points how far away from the `average` they
 are allowed to go, luckily, most of the points will obey this order (some
 rebel points might escape...).
@@ -70,6 +70,7 @@ Gaussian noise will basically add (or subtract) a random amount to the data
 Soooooo... let's get started, load a dataset (you should know how to do this
 by now), and go to `Dataset->Transform...->Custom Function (All)`, you'll see
 something like this:
+
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/funcs/cust.png|alt=Custom]]
 
 The idea is that the expression that you write will be applied to all the
@@ -81,8 +82,8 @@ will go to the second and vice versa.
 When adding noise, we are actually only applying a transformation to `fx` so
 leave `x` alone for now.
 
-Since we don't want the noise to be gaussian, we'll need to add an `average`
-and a `variance`, the most "coherent" average is `fx` itself, and the variance
+Since we want the noise to be gaussian, we'll need to add an `average`
+and a `variance`; the most "coherent" average is `fx` itself, and the variance
 value will depend on the maximum and minimum values of `fx`, try and choose a
 variance that is at least 1 or 2 orders of magnitude less that the max value of
 `fx` (you can sort the table to have the largest value, and then divide that
