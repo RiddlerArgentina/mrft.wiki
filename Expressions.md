@@ -32,7 +32,7 @@ they are warrantied to return `1.0` for `true` and `0.0` for `false`. The
 available operators are: `&` (and), `|` (or), `¬` (not).
 
 ### Precedence
-For those who don't know precedence of operators refers to which of the
+For those who don't know, precedence of operators refers to which of the
 operators will be evaluated first when left alone. I won't bother you with
 numbers, the order of evaluation is as follows:
 ```
@@ -74,7 +74,7 @@ Please note that all of the trigonometric functions work in radian:
 
 ### Random (noise)
 
-There are 4 random (non deterministic functions available):
+There are 4 random (non deterministic) functions available:
 - No arguments: 
   - `rand`: random uniformly distributed number between `0.0` (inclusive) and `1.0` 
     (exclusive).
