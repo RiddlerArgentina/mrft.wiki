@@ -22,6 +22,6 @@ Once running go to `Examples` -> Select one and press `F5` so it will start
 training.
 
 ## What's next?
-- [[Getting familiar with the `mrft` GUI|Tour]]
+- [Getting familiar with the `mrft` GUI|Tour](https://github.com/dktcoding/mrft/wiki/Tour)
 - [[Generating and transforming data|Data manipulation]]
 - [[Integration|Integration]]
