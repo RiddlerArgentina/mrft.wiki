@@ -15,7 +15,7 @@ building it is easy!
 
 Well... [here](https://raw.githubusercontent.com/wiki/dktcoding/mrft/download/jars.jpg)
 are some packaged `jars`, and here's the program
-[`mrft-1.0.jar`](http://bit.ly/2fL2wLe).
+[`mrft-1.1.0.jar`](https://raw.githubusercontent.com/wiki/dktcoding/mrft/download/mrft-1.1.0.jar).
 
 ## Quick start
 Once running go to `Examples` -> Select one and press `F5` so it will start
