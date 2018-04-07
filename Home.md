@@ -14,8 +14,8 @@ Once it's stable enough I will post a direct download link here... but really,
 building it is easy!
 
 Well... [here](https://raw.githubusercontent.com/wiki/dktcoding/mrft/download/jars.jpg)
-are some packaged `jars`, and here's the program
-[`mrft-1.1.0.jar`](https://raw.githubusercontent.com/wiki/dktcoding/mrft/download/mrft-1.1.0.jar).
+are some packaged `jars`, and the binaries are in the 
+[Releases](https://github.com/RiddlerArgentina/mrft/releases) page.
 
 ## Quick start
 Once running go to `Examples` -> Select one and press `F5` so it will start
