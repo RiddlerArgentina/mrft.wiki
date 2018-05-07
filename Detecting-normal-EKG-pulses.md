@@ -35,7 +35,7 @@ even use a synthesizer like [`Java ECG Generator`](http://www.mit.edu/~gari/CODE
 
 ## Training
 Open `mrft` select the menu `Examples`->`EKG (Synth)` this will populate the
-tables the following way:
+tables the following way: 
 
 [[https://raw.githubusercontent.com/wiki/dktcoding/mrft/imgs/ekg/data.png|alt=Data]]
 
